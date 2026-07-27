@@ -1,0 +1,90 @@
+Date: 27/7/2026
+Time: 8:49
+Phone Number: +5519981389982
+Message: Olá! Esta mensagem foi enviada com Python!
+--------------------
+Date: 27/7/2026
+Time: 10:0
+Phone Number: +5519999999999
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 10:1
+Phone Number: +5519981389982
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 10:4
+Phone Number: +5519981389982
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 10:4
+Phone Number: +5519987666096
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 10:4
+Phone Number: +5519982095693
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 10:5
+Phone Number: +5519997418309
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 10:5
+Phone Number: +5519993116217
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 11:14
+Phone Number: +5519982095693
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 11:14
+Phone Number: +5519981389982
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 11:21
+Phone Number: +5519987666096
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 11:21
+Phone Number: +5519993116217
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 11:22
+Phone Number: +5519997418309
+Message: Olá! Esta é uma mensagem automática.
+--------------------
+Date: 27/7/2026
+Time: 11:26
+Phone Number: +5519981389982
+Message: MENSAGEM AUTOMATICA: Olá, willian! Você tem uma encomenda na portaria para retirar.
+--------------------
+Date: 27/7/2026
+Time: 11:27
+Phone Number: +5519993116217
+Message: MENSAGEM AUTOMATICA: Olá, joe! Você tem uma encomenda na portaria para retirar.
+--------------------
+Date: 27/7/2026
+Time: 11:28
+Phone Number: +5519982095693
+Message: MENSAGEM AUTOMATICA: Olá, pada! Você tem uma encomenda na portaria para retirar.
+--------------------
+Date: 27/7/2026
+Time: 11:28
+Phone Number: +5519993116217
+Message: MENSAGEM AUTOMATICA: Olá, joe! Você tem uma encomenda na portaria para retirar.
+--------------------
+Date: 27/7/2026
+Time: 11:29
+Phone Number: +5519981389982
+Message: MENSAGEM AUTOMATICA: Olá, willian! Você tem uma encomenda na portaria para retirar.
+--------------------
